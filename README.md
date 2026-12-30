@@ -1,28 +1,65 @@
-# Hi, I'm Hossam Eldin 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Hossam Eldin — Full-Stack Developer" />
+</p>
 
-**Full Stack Developer · DevOps & Linux Enthusiast**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=900&color=22D3EE&background=0B0E14&center=true&vCenter=true&width=900&height=85&size=24&lines=Full-Stack+Developer;Building+cozy+3D+rooms+and+real-world+apps;Python+%C2%B7+TypeScript+%C2%B7+Linux+%C2%B7+Docker;Open+to+full-stack+opportunities" alt="Typing intro" />
+</p>
 
-I build practical web applications with Python and modern web technologies, with a strong focus on Linux systems, automation, and reliable deployments.
+<p align="center">
+  <a href="https://www.linkedin.com/in/hossam-eldin-mandil-a01981427/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Hoss-dev22?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+</p>
 
-## What I work with
+## 🕹️ PLAYER 1 — ABOUT
 
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Full stack:** Backend APIs, responsive frontends, databases, and application integrations
-- **DevOps:** Linux, shell scripting, Git, Docker, deployment automation
+I'm **Hossam Eldin**, a full-stack developer who builds practical web applications with Python and modern TypeScript/JavaScript — with a strong focus on Linux systems, automation, and reliable deployments.
 
-## Featured projects
+I enjoy turning messy real-world workflows into clean tools: a teacher's gradebook that just works, a business running its daily inventory from one screen, or a cozy 3D room that helps you think. Open to **full-stack / backend opportunities** (remote-friendly).
 
-- [Cozy Thinking Room](https://github.com/Hoss-dev22/cozy-thinking-room)
-- [Business Management Demo](https://github.com/Hoss-dev22/business-management-demo)
-- [Our Story](https://github.com/Hoss-dev22/our-story)
-- [ICT Teacher](https://github.com/Hoss-dev22/ict-teacher)
+## 🛠️ TECH STACK
 
-## Currently
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,nodejs,postgres,supabase,docker,linux,git,github,vite&theme=dark&perline=14" alt="Tech stack" />
+</p>
 
-- Building full-stack applications
-- Improving Linux workflows and deployment practices
-- Learning through real-world projects and open-source tools
+- **Languages:** Python · TypeScript · JavaScript · HTML · CSS
+- **Full stack:** FastAPI backends, responsive frontends (React, Three.js), PostgreSQL/Supabase, REST APIs
+- **DevOps:** Linux · shell scripting · Git/GitHub · Docker · deployment automation
 
-## Let's connect
+## 🏆 FEATURED QUESTS — LIVE DEMOS INSIDE!
 
-- [GitHub](https://github.com/Hoss-dev22)
+> Every demo below runs on **fake seed data in your browser** — no real records, no backend. Click a screenshot to play!
+
+| **🏡 Cozy Thinking Room** | **🎓 ICT Teacher** |
+| :--- | :--- |
+| [![Cozy Thinking Room](assets/cozy.jpg)](https://hoss-dev22.github.io/cozy-thinking-room/) | [![ICT Teacher demo](assets/ict-teacher.jpg)](https://hoss-dev22.github.io/ict-teacher-demo/) |
+| A personal, ADHD-friendly **3D thinking room** (Three.js): an in-room phone with tasks, calendar, games and a Pied-à-terre cat — offline-first PWA, no streaks, no guilt. | A **grade & performance manager** for one teacher: classes, students, assessments, weighted averages, rankings and at-risk alerts. Backend: FastAPI + Supabase (private). |
+| <a href="https://hoss-dev22.github.io/cozy-thinking-room/"><img src="https://img.shields.io/badge/▶_Live_Demo-22C55E?style=for-the-badge" alt="Live demo" /></a> <a href="https://github.com/Hoss-dev22/cozy-thinking-room"><img src="https://img.shields.io/badge/Source-Public-181717?style=for-the-badge&logo=github" alt="Public source" /></a> | <a href="https://hoss-dev22.github.io/ict-teacher-demo/"><img src="https://img.shields.io/badge/▶_Live_Demo_·_Fake_Data-22C55E?style=for-the-badge" alt="Live demo with fake data" /></a> <img src="https://img.shields.io/badge/Source-Private-6B7280?style=for-the-badge&logo=lock" alt="Private source" /> |
+| `TypeScript` · `Three.js` · `Vite` · `PWA` — try it, then "Add to Home Screen" | `Vanilla JS` · `FastAPI` · `PostgreSQL` · `Chart.js` — login: `demo` / `demo123` |
+
+| **💼 Business Management System** | **📖 Our Story** |
+| :--- | :--- |
+| [![Business Management demo](assets/business.jpg)](https://hoss-dev22.github.io/business-demo/) | [![Our Story](assets/our-story.jpg)](assets/our-story.jpg) |
+| An **Arabic-first (AR/EN) offline business system**: inventory, suppliers, purchases, sales, payments, expenses, balances & reports — with role-based permissions. | A mobile-first **interactive Arabic storybook PWA**: 3D RTL page turns, magical-ink scenes and hidden secrets. A personal project, shown by screenshot. |
+| <a href="https://hoss-dev22.github.io/business-demo/"><img src="https://img.shields.io/badge/▶_Live_Demo_·_Fake_Data-22C55E?style=for-the-badge" alt="Live demo with fake data" /></a> <img src="https://img.shields.io/badge/Source-Private-6B7280?style=for-the-badge&logo=lock" alt="Private source" /> | <img src="https://img.shields.io/badge/Preview-Screenshots-F59E0B?style=for-the-badge" alt="Screenshot preview" /> <img src="https://img.shields.io/badge/Source-Private-6B7280?style=for-the-badge&logo=lock" alt="Private source" /> |
+| `React` · `TypeScript` · `FastAPI` · login: `worker` / `Worker@123` | `Vanilla JS` · `CSS 3D` · `PWA` — personal project (private) |
+
+## 🐍 CONTRIBUTION ARCADE
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hoss-dev22/Hoss-dev22/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hoss-dev22/Hoss-dev22/output/github-snake.svg" />
+    <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/Hoss-dev22/Hoss-dev22/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+## 📫 CONNECT
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hossam-eldin-mandil-a01981427/"><img src="https://img.shields.io/badge/LinkedIn-Hossam_Eldin_Mandil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="https://github.com/Hoss-dev22?tab=repositories"><img src="https://img.shields.io/badge/GitHub-@Hoss--dev22-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+</p>
+
+<p align="center"><code>★ INSERT COIN TO CONTINUE ★</code></p>
