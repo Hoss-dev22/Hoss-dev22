@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hossam Eldin — Full-Stack Developer" />
+  <img src="assets/header.svg?v=2" width="100%" alt="Hossam Eldin — Full-Stack Developer · Anime · Game Dev · Web · SaaS · DevOps · Linux" />
 </p>
 
 <p align="center">
